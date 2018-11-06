@@ -10,3 +10,5 @@ At the present moment, this code is good for just writing the received text to a
 Once the text is received and passed, this can be very useful for real-time monitoring.
 
 This is a python script, and should run out of the box, except you will need to change the port you are receiving data on, and possibly the baud rate.
+
+The program was  written for the raspberry pi, so that NAS devices, running Windows VMs didn't have to run 24/7 and consume large amounts of power.
